@@ -22,13 +22,13 @@ public class FrmLogin extends JFrame {
     }
 
     private void initComponents() {
-        setTitle("Smart Business Pro - Inicio de sesión");
+        setTitle("SuperMarket Express - Inicio de sesión");
         setDefaultCloseOperation(EXIT_ON_CLOSE);
         setSize(400, 300);
         setLocationRelativeTo(null);
         setResizable(false);
 
-        JLabel lblTitulo = new JLabel("Smart Business Pro", SwingConstants.CENTER);
+        JLabel lblTitulo = new JLabel("SuperMarket Express", SwingConstants.CENTER);
         lblTitulo.setFont(new Font("SansSerif", Font.BOLD, 24));
         JLabel lblSub = new JLabel("Iniciar sesión", SwingConstants.CENTER);
         JPanel encabezado = new JPanel(new GridLayout(2, 1, 0, 4));

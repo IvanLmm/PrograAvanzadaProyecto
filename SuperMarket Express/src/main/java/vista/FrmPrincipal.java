@@ -33,7 +33,7 @@ public class FrmPrincipal extends JFrame {
     }
 
     private void initComponents() {
-        setTitle("Smart Business Pro");
+        setTitle("SuperMarket Express");
         setDefaultCloseOperation(EXIT_ON_CLOSE);
         setSize(1200, 720);
         setLocationRelativeTo(null);
